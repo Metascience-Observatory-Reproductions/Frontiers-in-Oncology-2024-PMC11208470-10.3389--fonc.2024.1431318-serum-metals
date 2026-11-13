@@ -1,0 +1,4 @@
+1104 seeds, windows of 211 in the first 1200 draws; distinct values per column: Serum Magnesium (mEq L) MPE: 211, Serum Zn (µmol L) MPE: 211
+Serum Magnesium (mEq L) MPE top 3 (correlation, seed, window start): [(0.995266934575675, 949, 87), (0.9954972670586231, 418, 958), (0.9958218557312458, 359, 52)]
+Serum Zn (µmol L) MPE top 3 (correlation, seed, window start): [(0.9913707084682382, 359, 42), (0.9916387999137655, 761, 966), (0.9924218808827292, 239, 451)]
+an exact match would have correlation 1.0000
