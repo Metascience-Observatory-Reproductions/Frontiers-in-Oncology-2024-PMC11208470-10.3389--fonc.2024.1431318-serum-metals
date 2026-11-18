@@ -12,6 +12,10 @@
 Ji J., Shi T., Yan L., Wang K., Jiang K., Jiang Y., Pan S., Yu Y., Li C. "Development of a diagnostic algorithm to ascertain malignant pleural effusion utilizing clinical indicators and serum metal concentrations." *Frontiers in Oncology* 2024; 14: 1431318.
 [doi:10.3389/fonc.2024.1431318](https://doi.org/10.3389/fonc.2024.1431318) · [Europe PMC](https://europepmc.org/article/PMC/PMC11208470).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `DataSheet_1.xlsx` has two clinical sheets (428 patients) and four metal sheets: "Serum Calcium (mg dL)", "Serum Magnesium (mEq L)", "Serum Copper (μg dL)" and "Serum Zn (µmol L)". Each metal sheet has a `BPE` column (211 values) and an `MPE` column (217 values). `serum_metals.csv` transcribes them, one row per sheet row; `clinical_data.csv` merges the two clinical sheets by ID.
@@ -168,7 +172,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding statement). "The author(s) declare that no financial support was received for the research, authorship, and/or publication of this article."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
